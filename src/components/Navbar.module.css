@@ -1,0 +1,168 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6%;
+  transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+}
+
+.scrolled {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08), 0 4px 24px rgba(0, 0, 0, 0.06);
+  padding: 14px 6%;
+}
+
+.logo {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+  line-height: 1;
+}
+
+.scrolled .logo {
+  color: #002554;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navLink {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.2px;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: currentColor;
+  transition: width 0.25s ease;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.navLink:hover {
+  color: rgba(255, 255, 255, 1);
+}
+
+.scrolled .navLink {
+  color: #2D3748;
+}
+
+.scrolled .navLink:hover {
+  color: #003DA5;
+}
+
+.navCta {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  letter-spacing: 0.2px;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.navCta:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.scrolled .navCta {
+  background: #003DA5;
+  border-color: #003DA5;
+  color: #ffffff;
+}
+
+.scrolled .navCta:hover {
+  background: #002554;
+  border-color: #002554;
+}
+
+.menuBtn {
+  display: none;
+  color: white;
+  padding: 4px;
+}
+
+.scrolled .menuBtn {
+  color: #002554;
+}
+
+.mobileMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  padding: 24px 6%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border-top: 1px solid #f0f0f0;
+}
+
+.mobileLink {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #2D3748;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+  transition: color 0.2s;
+}
+
+.mobileLink:hover {
+  color: #003DA5;
+}
+
+.mobileCta {
+  margin-top: 12px;
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  padding: 14px 24px;
+  border-radius: 50px;
+  background: #003DA5;
+  color: white;
+  font-size: 0.95rem;
+  transition: background 0.25s ease;
+}
+
+.mobileCta:hover {
+  background: #002554;
+}
+
+@media (max-width: 900px) {
+  .navLinks {
+    display: none;
+  }
+
+  .menuBtn {
+    display: flex;
+  }
+}

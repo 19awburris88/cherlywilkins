@@ -1,0 +1,6 @@
+/* Global section width containment is handled per-component.
+   This file handles only cross-cutting concerns. */
+
+main {
+  flex: 1;
+}

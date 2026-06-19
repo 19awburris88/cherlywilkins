@@ -1,0 +1,144 @@
+.section {
+  padding: 120px 0;
+  background: #F5F7FA;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 6%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #003DA5;
+  margin-bottom: 16px;
+}
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: #002554;
+  margin-bottom: 24px;
+}
+
+.heading em {
+  font-style: italic;
+  color: #003DA5;
+}
+
+.divider {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, #003DA5, #7EB3FF);
+  border-radius: 2px;
+  margin-bottom: 28px;
+}
+
+.body {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #4a5568;
+  margin-bottom: 20px;
+}
+
+.imageWrap {
+  margin-top: 12px;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 200px;
+  border-radius: 20px;
+  background: #EAF2FF;
+  border: 1px solid #d0e4fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #7a9cc8;
+  font-size: 0.85rem;
+}
+
+.gridCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-content: start;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 61, 165, 0.08);
+}
+
+.cardIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #EAF2FF;
+  border: 1px solid #d0e4fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #003DA5;
+  margin-bottom: 16px;
+}
+
+.cardTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #002554;
+  margin-bottom: 8px;
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: #718096;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+
+  .gridCol {
+    grid-template-columns: 1fr;
+  }
+}
